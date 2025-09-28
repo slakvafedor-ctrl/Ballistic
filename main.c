@@ -1,19 +1,14 @@
 #include <stdio.h>
 #include <math.h>
-#define PI 3,1415
-#define g 9,8
-float  gr(float grad);
-float t(float v);
-float L(float v, float rad);
-float H(float v, float rad);
+#include "ph.h"
 int main (){
 float grad, v, L,H,rad,t;
-scanf("%d%d", &grad, &v);
+scanf("%f%f", &grad, &v);
 rad = gr(grad);
-t = t(v);
-L= L(v,rad);
-H= H(v, rad);
-printf ("%d\n %d\n %d\n",t,L,H);
+t = tp1(v, rad);
+L= Lp(v,rad);
+H= Hp(v, rad);
+printf ("%f\n %f\n %f\n",t,L,H);
 return 0;
 }
 
